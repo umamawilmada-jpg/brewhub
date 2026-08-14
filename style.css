@@ -1,0 +1,69 @@
+@charset "utf-8";
+/* CSS Document */
+
+/*-----header ----*/ 
+.site{
+  background:#fc4c00;   /* orange background */
+  color:#fff;
+}
+
+.wrap{
+  max-width:1180px;
+  margin:0 auto;
+  padding:0 28px;
+}
+
+.nav{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:20px 0;
+}
+
+.brand{
+  font-family:'Archivo','Jost',sans-serif;
+  font-weight:800;
+  font-size:24px;
+  color:#fff;
+  text-decoration:none;
+}
+
+.nav-links{
+  display:flex;
+  gap:34px;
+  align-items:center;
+  font-size:15px;
+  font-family:'Playfair Display',Georgia,serif;
+}
+.nav-links a{
+  color:rgba(255,255,255,.92);
+  text-decoration:none;
+  padding:6px 2px;
+  border-bottom:1px solid transparent;   /* underline for active page */
+}
+.nav-links a:hover{
+  border-color:#fff;
+  color:#fff;
+}
+
+.nav-actions{
+  display:flex;
+  align-items:center;
+  gap:20px;
+  font-family:'Playfair Display',Georgia,serif;
+  font-size:15px;
+}
+.nav-actions a{
+  color:#fff;
+  text-decoration:none;
+}
+
+.icon-btn{
+  display:flex;
+  align-items:center;
+  gap:7px;
+}
+.icon-btn svg{
+  width:18px;
+  height:18px;
+}
