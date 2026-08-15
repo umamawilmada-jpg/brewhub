@@ -3,8 +3,12 @@
 
 /*-----header ----*/ 
 .site{
-  background:#fc4c00;   /* orange background */
-  color:#fff;
+  display: flex;
+    align-items: center;
+    justify-content: space-between;          /*---navbar---*/
+    background-color: #a13d1f;
+    padding: 18px 40px;
+    width: 100%;
 }
 
 .wrap{
@@ -25,6 +29,7 @@
   font-weight:800;
   font-size:24px;
   color:#fff;
+	justify-content: flex-start;
   text-decoration:none;
 }
 
@@ -41,6 +46,7 @@
   padding:6px 2px;
   border-bottom:1px solid transparent;   /* underline for active page */
 }
+
 .nav-links a:hover{
   border-color:#fff;
   color:#fff;
@@ -58,12 +64,6 @@
   text-decoration:none;
 }
 
-.icon-btn{
-  display:flex;
-  align-items:center;
-  gap:7px;
-}
-.icon-btn svg{
-  width:18px;
-  height:18px;
-}
+
+/*----home----*/
+
