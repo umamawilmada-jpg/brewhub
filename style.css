@@ -19,10 +19,11 @@
   display: flex;
     align-items: center;
     justify-content: space-between;          /*---navbar---*/
-    background-color: #a13d1f;
+    background-color: #2b1008;
     padding: 18px 400px;
     width: 100%;
 }
+
 
 .wrap{
   max-width:1180px;
@@ -46,6 +47,7 @@
   text-decoration:none;
 	 text-align: left;
 }
+
 
 .nav-links{
   display:flex;
@@ -88,7 +90,7 @@
 /*-----about---*/
 
  .about{
-	padding:70rem 6vw 7rem;
+	padding:60rem 6vw 7rem;
     grid-template-columns:1fr 1fr;
     min-height:92vh;
 	display: flex;
@@ -515,7 +517,7 @@ color:#aaa;
 .fade-box {
   position: absolute;
   top: 20%;
-  left: 5%;
+  left: 10%;
   transform: translateX(-50%);
   background: transparent;
   color: white;
@@ -527,13 +529,17 @@ color:#aaa;
 }
 
 .fade-box h1{
+    font-family: 'Playfair Display',Georgia,serif;
     text-align: center;
 	color:#7E3E2C;
 	font-size: 60px 
 }
 
-.fade-box p{
-	
+.fade-box p{ 
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-weight: 60;
+    font-style: italic;
 	font-size: 20px;
 	text-align: center;
 }
@@ -1024,63 +1030,65 @@ header a {
 
 /* Tracking */
 
+.hidden {
+    display: none;
+}
+
 .tracking-order {
-    background-color: #f8f4ef;
-    padding: 25px;
-    border-radius: 10px;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    margin-top: 20px;
 }
 
 .tracking {
     display: flex;
     align-items: center;
-    margin: 40px 0 25px;
+    justify-content: center;
+    margin: 40px 0;
 }
 
 .step {
     text-align: center;
+    min-width: 100px;
 }
 
 .step div {
-    width: 40px;
-    height: 40px;
-
+    width: 45px;
+    height: 45px;
     border-radius: 50%;
-
-    background-color: #ccc;
-
-    display: flex;
-    justify-content: center;
-    align-items: center;
-
-    margin: auto;
-
+    background: #ccc;
     color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
     font-weight: bold;
 }
 
 .step.active div {
-    background-color: #6f4e37;
+    background: #6f4e37;
 }
 
 .step p {
-    font-size: 12px;
-    margin-top: 8px;
-    white-space: nowrap;
+    margin-top: 10px;
+    font-size: 14px;
 }
 
 .line {
+    width: 100px;
     height: 4px;
-    width: 80px;
-    background-color: #ccc;
+    background: #ccc;
 }
 
 .active-line {
-    background-color: #6f4e37;
+    background: #6f4e37;
 }
 
 .status {
     text-align: center;
     font-weight: bold;
+    color: #6f4e37;
 }
 
 /* Animation */
