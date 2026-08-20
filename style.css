@@ -268,10 +268,12 @@
     cursor: pointer;
 }
 
+<!---footer--->
+footer,
 .footer {
     position: relative;
     z-index: 2;
-    background: #111;
+    background: #492300 !important;
     color: white;
     padding: 70px 10% 20px;
 }
@@ -495,7 +497,7 @@ color:#aaa;
 /*---front page ex--*/
   .card{
 	  top: 30%;
-  left: 19%;
+  left: 10%;
 	   position: absolute;
     width: 1200px;
     height: 400px;
@@ -525,7 +527,7 @@ color:#aaa;
 }
 
 .fade-box h1{
-    
+    text-align: center;
 	color:#7E3E2C;
 	font-size: 60px 
 }
@@ -544,11 +546,12 @@ color:#aaa;
 .menubut{
 	  position: absolute;
   top: 70%;
-  left: 50%;
+  left: 45%;
 	  animation: fadeIn 2s ease-in forwards;
 }
 
 .menubut button{
+
     background-color: #916631;
     color: white;
     border: none;
