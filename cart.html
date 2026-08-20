@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en"> 
+    <head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>BrewHub Menu</title>
+		<link rel="stylesheet" href="stylefile.css">
+	</head>
+	
+	 <div data-site-header>   
+        <header class="site">
+            <a href="home.html" class="brand">BrewHub</a>
+			<div class="wrap nav">
+                <nav class="nav-links">                  
+                    <a href="home.html">Home</a>
+                    <a href="#about">About Us</a>        <!--id=about navigation-->
+                    <a href="menu.html">Shop All</a>
+                    <a href="track.html">Track Order</a>
+                </nav>
+				
+            <div class="nav-actions">
+                <a href="signup.html">Sign up</a>
+				<a href="login.html">Login</a>
+                <a href="cart.html">Cart
+                <span class="cart-count" data-cart-count style="display: none;">0</span> <!--have to check "cart-count"-class again-->
+            </a>
+            </div>
+            </div>
+        </header>
+	</div>
+	
+	
+<body>
+
+    <div class="cart-page">
+
+        <h1>Your Cart</h1>
+
+        <p class="cart-sub">
+            Your coffee is waiting for you...
+        </p>
+
+
+        <div id="cart-list"></div>
+
+
+        <div class="cart-summary">
+
+            <h2 id="total">
+                Total: Rs. 0
+            </h2>
+
+            <button onclick="clearCart()" class="clear-btn">
+                Clear Cart
+            </button>
+
+            <button onclick="checkout()" class="checkout-btn">
+                Checkout
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <script src="cart.js"></script>
+
+	<footer class="footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3>BrewHub</h3>
+                <p>Your cozy corner for good coffee, good vibes, and little moments.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="profile.html">Profile</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <p>Email: info@brewhub.com</p>
+                <p>Phone: +94 77 123 4567</p>
+                <p>Location: Colombo, Sri Lanka</p>
+            </div>
+            <div class="footer-col">
+                <h4>Follow Us</h4>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <ul>
+                    <li><a href="#terms">Terms & Conditions</a></li>
+                    <li><a href="#privacy">Privacy Policy</a></li>
+                    <li><a href="#cancellation">Cancellation Policy</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>©️ 2026 BrewHub | All Rights Reserved</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
